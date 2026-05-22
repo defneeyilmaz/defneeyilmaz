@@ -15,8 +15,8 @@
 ## About Me
 
 - Based in Izmir, Türkiye
-- Interested in backend systems, scalable applications, and product-focused development
-- Currently building backend and full-stack projects with ASP.NET Core and modern web technologies
+- Interested in software development and product-focused development
+- Building practical software projects and continuously learning new technologies
 - Open to remote and international opportunities
 
 ---
