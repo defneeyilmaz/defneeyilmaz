@@ -55,10 +55,6 @@ Authentication, workspace management, task workflows, realtime collaboration, AI
 ASP.NET Core 8 · PostgreSQL · Redis · EF Core · ASP.NET Identity · Docker  
 JWT auth, refresh token rotation, RBAC, multi-tenancy architecture, middleware, integration testing.
 
-### Air Pollution Monitoring Platform
-**Full-stack environmental monitoring platform**  
-FastAPI · React · PostgreSQL · Docker
-
 ---
 
 ## 📫 Contact
