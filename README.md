@@ -1,10 +1,14 @@
-# Hi, I'm Defne 👋
+<h1 align="center">Hi, I'm Defne 👋</h1>
 
-Software Engineering student graduating in June 2026.
+<p align="center">
+  Software Engineering student graduating in June 2026
+</p>
 
-I'm interested in backend development, software architecture, and building practical software products.
-
-Currently open to software engineering opportunities.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+Development;Building+Practical+Software+Products;Open+to+Software+Engineering+Opportunities" />
+  </a>
+</p>
 
 ---
 
@@ -17,7 +21,7 @@ Currently open to software engineering opportunities.
 
 ---
 
-## Tech Stack
+## 🛠 Tech Stack
 
 ### Languages
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
@@ -41,32 +45,28 @@ Currently open to software engineering opportunities.
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### WorkLaneX
-AI-powered team productivity workspace inspired by Jira, Notion, and Slack.
+An in-progress team productivity platform inspired by Jira, Notion, and Slack.
 
 **Tech:** ASP.NET Core, Next.js, PostgreSQL, SignalR, OpenAI API
 
-Features:
-- JWT authentication
-- Role-based workspace management
-- Kanban boards
-- Real-time task updates
-- Team chat
-- Shared documentation
-- Notifications
-- Dashboard analytics
-- AI-assisted task breakdowns
+Current focus:
+- Authentication & authorization
+- Workspace and role management
+- Task management workflows
+- Real-time collaboration features
+- AI-assisted productivity features
 
 ---
 
 ### MultiTenantSaaS
-Multi-tenant authentication and authorization platform built with ASP.NET Core.
+An in-progress multi-tenant SaaS authentication and authorization platform.
 
 **Tech:** ASP.NET Core 8, PostgreSQL, Redis, EF Core, ASP.NET Identity, Docker
 
-Focus:
+Current focus:
 - JWT authentication
 - Refresh token rotation
 - Multi-tenancy architecture
@@ -84,31 +84,18 @@ Full-stack monitoring platform for collecting and visualizing environmental data
 
 ---
 
-## Currently Building
+## 🌱 Currently Building
 
-- WorkLaneX — AI-powered team productivity workspace
-- MultiTenantSaaS — multi-tenant authentication & authorization platform
-- Expanding backend expertise with ASP.NET Core and distributed application patterns
-  
+- WorkLaneX — team productivity platform currently in development
+- MultiTenantSaaS — multi-tenant SaaS authentication platform
+- Learning through hands-on backend and product development projects
+
 ---
 
-## Contact
+## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/defne-y%C4%B1lmaz-44b4a025b/)
+<p>
+  <a href="https://www.linkedin.com/in/defne-y%C4%B1lmaz-44b4a025b/">LinkedIn</a>
+</p>
 
 📧 defneyilmaz210@gmail.com
-
-<!--
-**defneeyilmaz/defneeyilmaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
