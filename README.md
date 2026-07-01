@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm Defne 👋</h1>
 
 <p align="center">
-  Software Engineering student graduating in June 2026
+  Software Engineer
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+Development;Building+Practical+Software+Products;Open+to+Software+Engineering+Opportunities" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+Development;Building+Practical+Software+Products;" />
   </a>
 </p>
 
@@ -54,6 +54,16 @@ Authentication, workspace management, task workflows, realtime collaboration, AI
 **In-progress multi-tenant authentication & authorization platform**  
 ASP.NET Core 8 · PostgreSQL · Redis · EF Core · ASP.NET Identity · Docker  
 JWT auth, refresh token rotation, RBAC, multi-tenancy architecture, middleware, integration testing.
+
+---
+
+### Activity
+
+<div align="center">
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=defneeyilmaz&hide_border=true&background=0d1117&ring=A855F7&fire=FF6D00&currStreakLabel=A855F7&sideNums=c9d1d9&currStreakNum=c9d1d9&sideLabels=A855F7&dates=6e7681)](https://git.io/streak-stats)
+
+</div>
 
 ---
 
